@@ -1,0 +1,236 @@
+[
+  {
+    "case": "cantilever_1_load_1",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 1,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: p = 32.20 kN, Mcr = 96.59 kNm"
+  },
+  {
+    "case": "cantilever_1_load_2",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 2,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 39.86 kN/m, Mcr = 179.39 kNm"
+  },
+  {
+    "case": "cantilever_1_load_3",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 3,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 14.18 kN/m, Mcr = 127.61 kNm"
+  },
+  {
+    "case": "cantilever_1_load_4",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 4,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 8.56 kN/m, Mcr = 115.52 kNm"
+  },
+  {
+    "case": "cantilever_1_load_5",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 5,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: p = 29.00 kN, Mcr = 130.52 kNm"
+  },
+  {
+    "case": "cantilever_1_load_6",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 6,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: m = 26.62 kNm, Mcr = 26.62 kNm"
+  },
+  {
+    "case": "cantilever_2_load_1",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 1,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: p = 13.24 kN, Mcr = 39.72 kNm"
+  },
+  {
+    "case": "cantilever_2_load_2",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 2,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 13.92 kN/m, Mcr = 62.62 kNm"
+  },
+  {
+    "case": "cantilever_2_load_3",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 3,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 5.47 kN/m, Mcr = 49.27 kNm"
+  },
+  {
+    "case": "cantilever_2_load_4",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 4,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: q = 3.39 kN/m, Mcr = 45.71 kNm"
+  },
+  {
+    "case": "cantilever_2_load_5",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 5,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: p = 11.07 kN, Mcr = 49.81 kNm"
+  },
+  {
+    "case": "cantilever_2_load_6",
+    "parameters": {
+      "e": 200000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 45,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 6,
+      "loadPosition": 0,
+      "sym": 1,
+      "poisson": 0.3
+    },
+    "result": "LTB has been evaluated: m = 14.78 kNm, Mcr = 14.78 kNm"
+  },
+  {
+    "case": "aluminium_cantilever_1",
+    "parameters": {
+      "e": 70000,
+      "L": 3000,
+      "h": 177.4,
+      "bf1": 90,
+      "bf2": 90,
+      "tf1": 11.3,
+      "tf2": 11.3,
+      "tw": 7.5,
+      "loadType": 1,
+      "loadPosition": 0,
+      "sym": 0,
+      "poisson": 0.33
+    },
+    "result": "LTB has been evaluated: p = 11.19 kN, Mcr = 33.56 kNm"
+  }
+]
