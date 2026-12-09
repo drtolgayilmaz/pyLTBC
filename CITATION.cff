@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software using the metadata below. The associated paper is in the proof stage; its final citation, DOI, and publisher link will be added after publication."
+type: software
+title: "pyLTBC: Elastic lateral-torsional buckling of I-section cantilevers"
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Tolga"
+  - family-names: "Tezcan"
+    given-names: "Ayşe Sefa"
+  - family-names: "Erdem"
+    given-names: "R. Tuğrul"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/drtolgayilmaz/pyLTBC"
+keywords:
+  - lateral-torsional buckling
+  - cantilever
+  - Ritz method
+  - structural stability
