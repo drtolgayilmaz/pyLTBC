@@ -234,7 +234,12 @@ def calculate():
         tf1 = float(entry_tf1.get())
         tf2 = float(entry_tf2.get())
         tw = float(entry_tw.get())
+        for name, value, unit in (("E", e, "MPa"), ("tw", tw, "mm")):
+            if not np.isfinite(value) or value <= 0:
+                raise ValueError(f"{name} must be finite and greater than zero ({unit}).")
         loadType = int(combo_load_type.get())
+        if loadType not in range(1, 7):
+            raise ValueError("Load type must be an integer from 1 to 6.")
         loadPosition = position_var.get()
         sym = sym_var.get()
         screen = geometric_screen(L, h, bf1, bf2, tf1, tf2)
@@ -292,7 +297,7 @@ if __name__ == "__main__":
         tk.Label(center_inner, text=label, font=("Arial", 12)).grid(row=i, column=0, sticky="e", pady=3)
         entries[i].grid(row=i, column=1, pady=3)
     tk.Label(center_inner, text=labels[-1], font=("Arial", 12)).grid(row=9, column=0, sticky="e", pady=3)
-    combo_load_type = ttk.Combobox(center_inner, values=list(range(1,7)), width=5, font=("Arial", 12))
+    combo_load_type = ttk.Combobox(center_inner, values=list(range(1,7)), state="readonly", width=5, font=("Arial", 12))
     combo_load_type.current(0)
     combo_load_type.grid(row=9, column=1, pady=3)
     # --- Load Position ve Section Symmetry: Tam Ortalı ---

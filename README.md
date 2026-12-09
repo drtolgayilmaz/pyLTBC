@@ -43,7 +43,7 @@ Enter dimensions in **mm** and `E` in **MPa (N/mm²)**. The input `h` is the **c
 d = h + tf1 + tf2
 ```
 
-`bf1`, `tf1` describe the top flange; `bf2`, `tf2` describe the bottom flange; `tw` is the web thickness. All dimensions and `E` must be positive and finite. The isotropic material input requires `-1 < nu < 0.5`.
+`bf1`, `tf1` describe the top flange; `bf2`, `tf2` describe the bottom flange; `tw` is the web thickness. The GUI rejects zero, negative, or non-finite values for all dimensions and `E` before calling the solver. The isotropic material input requires `-1 < nu < 0.5`. The load-case selector is read-only and offers cases 1–6.
 
 Choose the load case, load position, and section symmetry, then click **Calculate**. Use **Doubly Symmetric** only when both flange widths and thicknesses are equal. The inherited GUI starting widths are 120 and 90 mm, so select **Mono Symmetric** for those starting dimensions, or change both widths to 90 mm for Cantilever 1 below. The symmetry selection is supplied by the user; it is not inferred automatically.
 
@@ -128,7 +128,7 @@ The web contribution uses `h0`. The included paper verification sections have eq
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The checks cover the included paper examples, aluminium input, the unequal-thickness section expression, screening boundaries, and preservation of the embedded images. They do not validate the model for all possible inputs.
+The checks cover the included paper examples, aluminium input, the unequal-thickness section expression, screening boundaries, GUI input validation, and preservation of the embedded images. They do not validate the model for all possible inputs.
 
 ## Citation
 
